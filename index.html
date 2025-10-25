@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Service Appointment</title>
+</head>
+<body style="background-color: #f2f2f2; color: #333;">
+
+<!-- Page Heading -->
+<h1><center><b>Book Your Car Service Appointment</b></center></h1>
+<p>Please fill out the form below to schedule your car service. Fields marked with * are mandatory.</p>
+
+<!-- Form Starts Here -->
+<form action="/submit_appointment" method="post" autocomplete="on">
+
+<table>
+<tr>
+<td><label for="name">Full Name *</label></td>
+<td><input type="text" id="name" name="name" required></td>
+</tr>
+
+<tr>
+<td><label for="email">Email *</label></td>
+<td><input type="email" id="email" name="email" required></td>
+</tr>
+
+<tr>
+<td><label for="phone">Phone Number *</label></td>
+<td><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit" required></td>
+</tr>
+
+<tr>
+<td><label for="car_model">Car Model</label></td>
+<td><input type="text" id="car_model" name="car_model"></td>
+</tr>
+
+<tr>
+<td><label for="service_date">Preferred Date</label></td>
+<td><input type="date" id="service_date" name="service_date" min="2025-07-23"></td>
+</tr>
+
+<tr>
+<td><label for="service_time">Preferred Time</label></td>
+<td><input type="time" id="service_time" name="service_time"></td>
+</tr>
+
+<tr>
+<td><label for="service_type">Service Type</label></td>
+<td>
+<select id="service_type" name="service_type">
+  <optgroup label="Basic">
+    <option>Oil Change</option>
+    <option>Battery Check</option>
+  </optgroup>
+  <optgroup label="Advanced">
+    <option>Full Service</option>
+    <option>AC Repair</option>
+  </optgroup>
+</select>
+</td>
+</tr>
+
+<tr>
+<td><label for="additional_notes">Additional Notes</label></td>
+<td><textarea id="additional_notes" name="additional_notes" rows="4" cols="30"></textarea></td>
+</tr>
+
+<tr>
+<td><label for="rating">Service Priority (1-10)</label></td>
+<td><input type="range" id="rating" name="rating" min="1" max="10" step="1"></td>
+</tr>
+
+<tr>
+<td><label for="car_color">Car Color</label></td>
+<td><input type="color" id="car_color" name="car_color"></td>
+</tr>
+
+<tr>
+<td><label for="website">Your Website</label></td>
+<td><input type="url" id="website" name="website"></td>
+</tr>
+
+<tr>
+<td><label for="upload_file">Upload Car Photo</label></td>
+<td><input type="file" id="upload_file" name="upload_file"></td>
+</tr>
+
+<tr>
+<td colspan="2">
+<fieldset>
+<legend>Preferred Notification</legend>
+<label><input type="radio" name="notify" value="email"> Email</label>
+<label><input type="radio" name="notify" value="sms"> SMS</label>
+</fieldset>
+</td>
+</tr>
+
+<tr>
+<td><label for="hidden">Hidden Field</label></td>
+<td><input type="hidden" id="hidden" name="hidden" value="car_service_form"></td>
+</tr>
+
+<tr>
+<td><label for="preferred_model">Preferred Car Model (with suggestions)</label></td>
+<td>
+<input list="models" name="preferred_model" id="preferred_model">
+<datalist id="models">
+<option value="Toyota Corolla">
+<option value="Honda Civic">
+<option value="Ford F-150">
+<option value="Tesla Model 3">
+</datalist>
+</td>
+</tr>
+
+<tr>
+<td><label for="captcha">CAPTCHA</label></td>
+<td><input type="image" src="captcha.jpg" alt="CAPTCHA" width="100"></td>
+</tr>
+
+<tr>
+<td><button type="submit">Submit</button></td>
+<td><button type="reset">Reset</button></td>
+</tr>
+
+</table>
+
+</form>
+
+<!-- Multimedia Section -->
+<h2>Check out our Service Center</h2>
+
+<!-- Audio -->
+<audio controls>
+    <source src="garage-sound.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<!-- Video -->
+<video width="320" height="240" controls>
+    <source src="service-tour.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<!-- Google Map -->
+<iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.01915192393!2d-122.41941518468113!3d37.77492977975905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b97e93b21%3A0x9cd65cf0b78b7c19!2sCar%20Service%20Center!5e0!3m2!1sen!2sin!4v1625065667587!5m2!1sen!2sin" 
+    width="400" 
+    height="300" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+</iframe>
+
+<!-- Clickable Image -->
+<p>
+<a href="https://www.example.com">
+<img src="car-service.jpg" alt="Visit our site" width="200">
+</a>
+</p>
+<div>
+<footer>
+    <p><center>&copy; 2025 Elite Car Service Center. All rights reserved.</center></p>
+</footer>
+</div>
+
+
+<!-- HTML Comment -->
+<!-- End of Car Service Appointment Form -->
+
+</body>
+</html>
